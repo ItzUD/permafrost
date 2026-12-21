@@ -1,2 +1,6 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "2908739ce311577da4194fd74498ed37baf1e546f716736c1b408a20a7c92b70"
+metafile = true
