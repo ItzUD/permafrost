@@ -31,6 +31,11 @@ hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
 metafile = true
 
 [[files]]
+file = "mods/armor-curve.pw.toml"
+hash = "cd117bd018cf69819df4f2fa5628c17ead528aba93c4b0026172ad6e696f5c3e"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "e507fd1e73f36217554585eba773c67041d6ad7f5bbd8922778c7639fad6c663"
 metafile = true
@@ -48,6 +53,11 @@ metafile = true
 [[files]]
 file = "mods/biome-replacer.pw.toml"
 hash = "fdbbb5f1d74ab489d5ff5bc6c819707bcff6e3901a08619a940a7720c5c38959"
+metafile = true
+
+[[files]]
+file = "mods/botania.pw.toml"
+hash = "d90321c5b93cac899c833140d215b98dcd30504e4807e56b05a9f677fd1c3fff"
 metafile = true
 
 [[files]]
@@ -76,8 +86,23 @@ hash = "cbed2f3783d85583f12ab06b55a5c6c7bc76eaa67065f7071edb25430604c113"
 metafile = true
 
 [[files]]
+file = "mods/colds-grappler-forge.pw.toml"
+hash = "51ee6c43f9649c4a642e02652440f9d5f1d55bf32cc5b468e255defdb87ad33b"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "76f59e1d86db9103ad352f13ef3b2fd33462116193ef46d266ba702b75a41c26"
+metafile = true
+
+[[files]]
 file = "mods/comforts.pw.toml"
 hash = "58bf97ca61f74ea9a540f6e6090aef631155748c49b83a7a338b34d8dece9109"
+metafile = true
+
+[[files]]
+file = "mods/configurable-mob-potion-effects.pw.toml"
+hash = "45e11c47c6d9fb389491056e550c647d21d016664826a353e168c239ba37c404"
 metafile = true
 
 [[files]]
@@ -141,6 +166,11 @@ hash = "f95749b6d6782b8cadc0fec27bf6611b54221597dc3a74dcb08b3d83948bcb74"
 metafile = true
 
 [[files]]
+file = "mods/curios.pw.toml"
+hash = "55d77d596c2d805f28b47ea53725ccaa220d2857177cad3909e48d8c12b2a2cb"
+metafile = true
+
+[[files]]
 file = "mods/e4mc.pw.toml"
 hash = "84fa72093059610e927050c39d4b2c71cfeb2cdc32028d6f3f6bab73a79de29e"
 metafile = true
@@ -181,11 +211,6 @@ hash = "617ede72ca4375e2444f0280c725ca4ebd84c9d95a2c1169b267e88204a4fcfc"
 metafile = true
 
 [[files]]
-file = "mods/fog.pw.toml"
-hash = "4236f656b725748f6b5ecb44b28f28f968b47dc3d5233a5cf26d1a07d19786f5"
-metafile = true
-
-[[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "b5dfc1ed07de5e850c30f4277412ee8e85e9d21c17f168bd8adf2bfa95ae664c"
 metafile = true
@@ -206,6 +231,11 @@ hash = "efda76423b21f9bfab4ad8d0411f0b06a199ab7e3e12ca16dc0586c1828b8f07"
 metafile = true
 
 [[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "39e65bf3c47517cdb2f9b4b49c6632dd56db797744faaf8b1a3726b1b95aacb4"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "b855f143da40d3975a390e76987a55c2ad307b5014208238bded1385bef3268c"
 metafile = true
@@ -216,8 +246,18 @@ hash = "c46659c3e873e0ca121f5215991ae8bc989132a3fea0c2da9eed0f22a947b2b9"
 metafile = true
 
 [[files]]
+file = "mods/grass-seeds.pw.toml"
+hash = "9ae5378c6e0b78352b83e56bcc8b5ecafa10bb63553c454c47f6f2a48533b8d6"
+metafile = true
+
+[[files]]
 file = "mods/hoarfrost-snow-blizzards.pw.toml"
 hash = "21a5de800c184fca3dd39babefafb4dfa5464eaaf489229de18867552cd10c92"
+metafile = true
+
+[[files]]
+file = "mods/hpslib.pw.toml"
+hash = "438b0aeec3e09f5ace1cef3be48767e7dd6126c541422dbc4b01338bab62fd42"
 metafile = true
 
 [[files]]
@@ -228,6 +268,11 @@ metafile = true
 [[files]]
 file = "mods/in-control.pw.toml"
 hash = "3e86e55a406d5c233458ff0a7defcaad90761f51c35a79f868863dca4656232e"
+metafile = true
+
+[[files]]
+file = "mods/item-filters.pw.toml"
+hash = "ff92eddb2bf6f1afe9fa7fc73d63ea9419e0cff77fbd4fd2936b51525fe9340c"
 metafile = true
 
 [[files]]
@@ -263,6 +308,16 @@ metafile = true
 [[files]]
 file = "mods/kubejs-create.pw.toml"
 hash = "7e9ef26310359f482e595815664b3d08381b30c6517c32a58078b0999e1d953a"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-eyejs.pw.toml"
+hash = "f85b81f8ad3dd1991bdc65a424c5a3772811c4cf552de6297d2d8be16c0af43f"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-mekanism-unofficial.pw.toml"
+hash = "a195d0ea25a8b006762a5fa1dd097f3acf1a884e0ef567bde11f696e587bd62d"
 metafile = true
 
 [[files]]
@@ -336,8 +391,18 @@ hash = "b0bba2c01044c7ea7d766ed803b02d36f6945c924a9b8cc9f5b6f22e66298d6e"
 metafile = true
 
 [[files]]
+file = "mods/patchouli.pw.toml"
+hash = "b2cb681aaf3e6085148392a06d40899239dc299aaf5ce0adf168fc225d922c97"
+metafile = true
+
+[[files]]
 file = "mods/placebo.pw.toml"
 hash = "8255bd191948b32fdf1c50de0c5ad7f9b7011a92a68933da45e827809d1f5b04"
+metafile = true
+
+[[files]]
+file = "mods/ponder-kjs.pw.toml"
+hash = "eb80a866d9ff6e07d70d78a903456d3bab45436ecb1741421943aa119809e622"
 metafile = true
 
 [[files]]
@@ -346,8 +411,18 @@ hash = "5e7783db288c3031b67928bed50ac2c0743f98802d0162b21b2aabb0d3961d74"
 metafile = true
 
 [[files]]
+file = "mods/primal-winter.pw.toml"
+hash = "e32c270da879ac30419d5fa3795a7f0a82cc1b90e37555bd485cc634a71a5e91"
+metafile = true
+
+[[files]]
 file = "mods/quantified-api.pw.toml"
 hash = "8673ba18d3d091666f82880ef693ad964436516989e1c87edc944cf3289c75cc"
+metafile = true
+
+[[files]]
+file = "mods/quark.pw.toml"
+hash = "4eb683644ee4e38e00b06df946b71ad8fedaa860fcabbd91ec6ceb71c65b8d81"
 metafile = true
 
 [[files]]
@@ -451,6 +526,11 @@ hash = "63f1be87084731c6d7784b74a5b2965078d5369998a43b4cb9af8bffc7ac9922"
 metafile = true
 
 [[files]]
+file = "mods/starter-kit.pw.toml"
+hash = "9f931b84e33cef039ebc685ea3ef978f71385ca8c7441edcdd487cf76a7284bb"
+metafile = true
+
+[[files]]
 file = "mods/storage-drawers.pw.toml"
 hash = "2d3b7210b4502d0e2acd6158b8a0282debd681aa8558c2237859eeaf43fa24cd"
 metafile = true
@@ -471,6 +551,11 @@ hash = "170b813fb73ae1f8113e5c47dc2d76e842e1f4b0c1d7bf20e99f0485e12a86ee"
 metafile = true
 
 [[files]]
+file = "mods/tinkers-kubejs-arsenal.pw.toml"
+hash = "74003f5a22052432c48129feff40c997f9183223e34b4a1e350473c508a60b8e"
+metafile = true
+
+[[files]]
 file = "mods/tinkers-levelling-addon.pw.toml"
 hash = "dc21266648b9b0fd6081c902f1a198799fa317fa042f3c580339b2e1ba2c6bc1"
 metafile = true
@@ -483,4 +568,14 @@ metafile = true
 [[files]]
 file = "mods/yeetusexperimentus.pw.toml"
 hash = "7dbe376c64d52ddc3e52ca6ce6b07d8c5d76bf9ef68d58267bb9e9c6d8fb2c09"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-caves.pw.toml"
+hash = "413a09dad105eeeb6137889be6e225ccd63e25bdc1995ef7745851f053c28c72"
+metafile = true
+
+[[files]]
+file = "mods/zeta.pw.toml"
+hash = "a9421a7a29ac8ee6e0598ea20025ad2c30e6198b796324184600621743437c91"
 metafile = true
