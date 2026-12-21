@@ -1,0 +1,13 @@
+name = "EyeJS: KubeJS Addon"
+filename = "eyejs-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "62c0f37476712083a0d12e9721ffb93b839c7754"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8508438
+project-id = 1624204

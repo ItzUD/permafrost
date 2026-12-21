@@ -1,0 +1,13 @@
+name = "HPSlib"
+filename = "hpslib-1.20.1-forge-1.8.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3c71e37d3d9ebb6b952065bf925c900bc14253da"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10366367
+project-id = 1852767

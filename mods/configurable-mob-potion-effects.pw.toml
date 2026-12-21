@@ -1,0 +1,13 @@
+name = "Configurable Mob Potion Effects"
+filename = "configurablemobpotioneffects-1.20.1-4.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2377ff4d99edf7e35c44da6c27a2da9876296978"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10416415
+project-id = 414486

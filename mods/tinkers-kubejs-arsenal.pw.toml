@@ -1,0 +1,13 @@
+name = "TIC KubeJS Arsenal"
+filename = "1.20.1-forge-TinkersKubeJSArsenal-0.3.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "da2fc19ae295ff50a07da907a14eecfacdff334b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10063382
+project-id = 1775729
