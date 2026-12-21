@@ -1,9 +1,13 @@
 hash-format = "sha256"
 
 [[files]]
-<<<<<<< HEAD
 file = "mods/ai-improvements.pw.toml"
 hash = "855a8aed204e15e2c3f26d8cd4c567547620fb1cbe60a3a0b2803fae11a6611d"
+metafile = true
+
+[[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "8afcc0605156507e57a87872fefa808f5753a11163f80193674b5e5e06b42759"
 metafile = true
 
 [[files]]
@@ -24,6 +28,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "e507fd1e73f36217554585eba773c67041d6ad7f5bbd8922778c7639fad6c663"
 metafile = true
 
 [[files]]
@@ -57,6 +66,11 @@ hash = "d658d6e9437c3d7078f9d8bf3ae46e952990b198d278ce2b131f875e1ee5c296"
 metafile = true
 
 [[files]]
+file = "mods/clumps.pw.toml"
+hash = "c854f6b25bc61ad39b71ce03ae70aea0fb3f806c9cf4b24e50e8d0c81c832757"
+metafile = true
+
+[[files]]
 file = "mods/cold-sweat.pw.toml"
 hash = "cbed2f3783d85583f12ab06b55a5c6c7bc76eaa67065f7071edb25430604c113"
 metafile = true
@@ -69,6 +83,11 @@ metafile = true
 [[files]]
 file = "mods/configured.pw.toml"
 hash = "c1bdeff356cd2ac164e2c0e6d0ceeda234db9774c2df44fb9f0e71d3960cc3f1"
+metafile = true
+
+[[files]]
+file = "mods/connectivity.pw.toml"
+hash = "bdf5ad809ebcc9d083501f9ffc139d9bd034bdce2ffd31127f3e968dd0b37382"
 metafile = true
 
 [[files]]
@@ -112,13 +131,48 @@ hash = "83c65e1eb2e5b72692adb428b3f713d7ca2fb681eded29c4414d657d2ea0cfa5"
 metafile = true
 
 [[files]]
+file = "mods/culllessleaves-reforged.pw.toml"
+hash = "7127df0e9cf067b92829a9b435b565a0f9434ae9bf413eda49510b5e666427ec"
+metafile = true
+
+[[files]]
+file = "mods/cupboard.pw.toml"
+hash = "f95749b6d6782b8cadc0fec27bf6611b54221597dc3a74dcb08b3d83948bcb74"
+metafile = true
+
+[[files]]
+file = "mods/e4mc.pw.toml"
+hash = "84fa72093059610e927050c39d4b2c71cfeb2cdc32028d6f3f6bab73a79de29e"
+metafile = true
+
+[[files]]
+file = "mods/embeddium.pw.toml"
+hash = "90eff86dd87a980cabf0ed7e1eddfdcf5f8ea843bfa1777f1daad1d3a6746b4e"
+metafile = true
+
+[[files]]
 file = "mods/enderman-overhaul.pw.toml"
 hash = "f29e468a2aa1801bc8d9fdb0608b148d3e6eca97b25ef146a3e5d26bdff03f89"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "8243c0caae59f7dc413fc529ad641f8c93af982b451eaac0c4e254cbd57cac0d"
+metafile = true
+
+[[files]]
 file = "mods/fast-leaf-decay.pw.toml"
 hash = "fd5aa059dd7e148e9ce801455b438425c0ad36537ce4b635edeb524900b15284"
+metafile = true
+
+[[files]]
+file = "mods/fastsuite.pw.toml"
+hash = "d27be8407395d2a10c4f06a1e5cd5cdfee6c0ebb55cecfaf180938489f65ad43"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "1bdf260b93529024685ade5d272bfeca5703b4a9fdb50bb86917e94834c60d8a"
 metafile = true
 
 [[files]]
@@ -167,67 +221,18 @@ hash = "21a5de800c184fca3dd39babefafb4dfa5464eaaf489229de18867552cd10c92"
 metafile = true
 
 [[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "668345630c52d853aca8a365144f98ac9d700013bf4e2e3bd444077a13fb4eb4"
+metafile = true
+
+[[files]]
 file = "mods/in-control.pw.toml"
 hash = "3e86e55a406d5c233458ff0a7defcaad90761f51c35a79f868863dca4656232e"
-=======
-file = "mods/alternate-current.pw.toml"
-hash = "2362e168d550f0a3a3bea1715a495d7c54fe6e9f159b948981eae15c53df597c"
-metafile = true
-
-[[files]]
-file = "mods/badoptimizations.pw.toml"
-hash = "35a95123b7e286e2276b423d7369c822e2d516815008ef47d61051eacc2956d5"
-metafile = true
-
-[[files]]
-file = "mods/clumps.pw.toml"
-hash = "e3173aaa4e9078ad7ace2b9ef43ce15ce9919c0b566d8830cea87264f92b3a6a"
-metafile = true
-
-[[files]]
-file = "mods/connectivity.pw.toml"
-hash = "ecc19205a3523f1d410c75ab03c60e8b7089820a87ad275f36a4a220cc7b6744"
-metafile = true
-
-[[files]]
-file = "mods/culllessleaves-reforged.pw.toml"
-hash = "e38d187eefae043e892eb6ce932f5360718d02d71f9e8072e8ec38ec0667753b"
-metafile = true
-
-[[files]]
-file = "mods/cupboard.pw.toml"
-hash = "5d3368bcf40c562ea8164ccff8c37cff109a28b7ea8b84bf64652d5abe884ba1"
-metafile = true
-
-[[files]]
-file = "mods/embeddium.pw.toml"
-hash = "a1575677daaaf6ea6dac12e5a10073e34025e5ca2c35b6d36ad4a5a0edbc0e82"
-metafile = true
-
-[[files]]
-file = "mods/entityculling.pw.toml"
-hash = "ffea506250fcaf74045df9d66d6b5295e57a2d8dc69f4b76465e978569f335af"
-metafile = true
-
-[[files]]
-file = "mods/fastsuite.pw.toml"
-hash = "75dc68e45d7c68af849412a7813d2c87da6b35c5f6205da71fafb6bb249c9f3e"
-metafile = true
-
-[[files]]
-file = "mods/ferritecore.pw.toml"
-hash = "5bd0506bc0be25116b234f2b5af9447f60d82ae1cb6c5be4e12d8841f6c2501c"
-metafile = true
-
-[[files]]
-file = "mods/immediatelyfast.pw.toml"
-hash = "ccc4c0ba67f157fa0f7e6db7126b411906635b643dae35b08b0ba7cb77e8229b"
->>>>>>> 2af9ef0473feb299e5e9dafba4fdb268e68ce162
 metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "2908739ce311577da4194fd74498ed37baf1e546f716736c1b408a20a7c92b70"
+hash = "1309f4657cd7c8019981fb5d0a9599a5525b3614d76d2269ab24233993b93e6b"
 metafile = true
 
 [[files]]
@@ -251,7 +256,6 @@ hash = "2f4dd47f2ac99a55c332638116596bbdc38a06ac86336bb662e42c604c3a96e6"
 metafile = true
 
 [[files]]
-<<<<<<< HEAD
 file = "mods/konfig.pw.toml"
 hash = "9c082a71a194b524373924bb0e8139149f3fbc7e995020fc2f5fa54b93a8a8eb"
 metafile = true
@@ -302,6 +306,11 @@ hash = "7c411a566d022680769ddb8323984fff292ddeb35e7d8fcfe2cc41b9885d9557"
 metafile = true
 
 [[files]]
+file = "mods/modernfix.pw.toml"
+hash = "81e5d6985f6b2e7804426c3b612a5ec0e9b34f7f714df5388a2554549c47be3a"
+metafile = true
+
+[[files]]
 file = "mods/mru.pw.toml"
 hash = "48e2ac25a43d029059a433afcb1d64458c18578335b2e8cb9c9789fbaef5d7bd"
 metafile = true
@@ -312,27 +321,23 @@ hash = "b3e71651872a93caf8dab6e0517617e987a8a05bcf62a333963a7e209febfb48"
 metafile = true
 
 [[files]]
+file = "mods/oculus.pw.toml"
+hash = "d070bdc77653aff6dfd6d052aed47255d0e4245b12113f980c167087901393a2"
+metafile = true
+
+[[files]]
 file = "mods/ohaydens-mob-control.pw.toml"
 hash = "b0bba2c01044c7ea7d766ed803b02d36f6945c924a9b8cc9f5b6f22e66298d6e"
 metafile = true
 
 [[files]]
+file = "mods/placebo.pw.toml"
+hash = "8255bd191948b32fdf1c50de0c5ad7f9b7011a92a68933da45e827809d1f5b04"
+metafile = true
+
+[[files]]
 file = "mods/power-grid.pw.toml"
 hash = "5e7783db288c3031b67928bed50ac2c0743f98802d0162b21b2aabb0d3961d74"
-=======
-file = "mods/modernfix.pw.toml"
-hash = "27d4762194503a7f77289a14f24a606bbdab1794efeebb3f943d02e3392e4c99"
-metafile = true
-
-[[files]]
-file = "mods/oculus.pw.toml"
-hash = "5ef885f9912ff6aa73db254b63a3cd22520f06261bc3c38e7c92f449806a9044"
-metafile = true
-
-[[files]]
-file = "mods/placebo.pw.toml"
-hash = "045d582e2c534c5bb96d7336b4ae2cd12692c6de29b19ae5f1dbfd8759c03b03"
->>>>>>> 2af9ef0473feb299e5e9dafba4fdb268e68ce162
 metafile = true
 
 [[files]]
@@ -341,7 +346,11 @@ hash = "8673ba18d3d091666f82880ef693ad964436516989e1c87edc944cf3289c75cc"
 metafile = true
 
 [[files]]
-<<<<<<< HEAD
+file = "mods/radium-reforged.pw.toml"
+hash = "0ea64d84a1bfdd7296649ba653afbaebead1e2d39f2909d260f2953721e6f25c"
+metafile = true
+
+[[files]]
 file = "mods/refined-storage-kubejs-compat-custom-disks-js.pw.toml"
 hash = "bde31130eeba2b46e5145ffd375f8589bb34bd025b2dbd0de3af82397bf8eb7c"
 metafile = true
@@ -399,6 +408,11 @@ metafile = true
 [[files]]
 file = "mods/skin-layers-3d.pw.toml"
 hash = "53433e0e00c6ac5ec43502a5e2728a34bd40b4557b97c46afd80cbceb4abb18b"
+metafile = true
+
+[[files]]
+file = "mods/smooth-chunk-save.pw.toml"
+hash = "9721aa48f9d2da358597d8d01bb8b6560b3cdf36dc2712d76f70194d8b5606a4"
 metafile = true
 
 [[files]]
@@ -464,13 +478,4 @@ metafile = true
 [[files]]
 file = "mods/yeetusexperimentus.pw.toml"
 hash = "7dbe376c64d52ddc3e52ca6ce6b07d8c5d76bf9ef68d58267bb9e9c6d8fb2c09"
-=======
-file = "mods/radium-reforged.pw.toml"
-hash = "77fa86d36ada0d178545853f987f9e71128e1833c9c29ae62c436c09bdb31948"
-metafile = true
-
-[[files]]
-file = "mods/smooth-chunk-save.pw.toml"
-hash = "94f56a755af7648a2e6c305bdd5d12dcb2c58608c30dd78b8dadb8629b1de8dc"
->>>>>>> 2af9ef0473feb299e5e9dafba4fdb268e68ce162
 metafile = true
