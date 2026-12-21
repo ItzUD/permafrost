@@ -1,0 +1,13 @@
+name = "[QAPI] | Quantified API"
+filename = "quantified-api-omni-2.2.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c6f45406e98250543778cce0a5d00401fa4f4a4f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10361212
+project-id = 1397967

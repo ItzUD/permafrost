@@ -4,3 +4,23 @@ hash-format = "sha256"
 file = "mods/jade.pw.toml"
 hash = "2908739ce311577da4194fd74498ed37baf1e546f716736c1b408a20a7c92b70"
 metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "bc4fd5133b5fe416def40e66fcaf4fceaf97ebb2182481b4997689233f82d9c7"
+metafile = true
+
+[[files]]
+file = "mods/jeir.pw.toml"
+hash = "7ccc4a55cf18076581fae592d7d72b9f06680d6615e130c131425e2fd7726d98"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-resources-jer.pw.toml"
+hash = "2f4dd47f2ac99a55c332638116596bbdc38a06ac86336bb662e42c604c3a96e6"
+metafile = true
+
+[[files]]
+file = "mods/quantified-api.pw.toml"
+hash = "8673ba18d3d091666f82880ef693ad964436516989e1c87edc944cf3289c75cc"
+metafile = true
