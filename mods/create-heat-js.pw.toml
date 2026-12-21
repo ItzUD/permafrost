@@ -1,0 +1,13 @@
+name = "Create Heat JS"
+filename = "create_heat_js-1.20.1-0.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3ceeb1578e2e6b343f357025785ecd0dcf5ee6e0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8168832
+project-id = 1034948

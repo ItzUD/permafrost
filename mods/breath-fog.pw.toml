@@ -1,0 +1,13 @@
+name = "Cold Breath Fog"
+filename = "breath-fog-1.0.1+mc1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ef3f1f9c51a0ab840b564aff21dd67147235ea7c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9072961
+project-id = 1728813

@@ -1,0 +1,13 @@
+name = "Amber Lib"
+filename = "amber-forge-11.7.0-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "170014276a2e5784bf4baf41e15b580eb659483e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9613095
+project-id = 1139910

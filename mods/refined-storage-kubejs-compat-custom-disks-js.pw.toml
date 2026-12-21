@@ -1,0 +1,13 @@
+name = "Custom Disks JS | Create Custom Refined Storage Disks with KubeJS"
+filename = "customdisksjs-forge-1.20.1-0.1.0-SNAPSHOT.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "adfb9a17fbb8707c7c63ba1f83764d51660906fe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9074458
+project-id = 1729254

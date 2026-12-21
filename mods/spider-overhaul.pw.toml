@@ -1,0 +1,13 @@
+name = "Spider Overhaul"
+filename = "SpiderOverhaul-0.1.1-Forge-v1.20.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f77e4633c7e654a78f0fe61c4b41b4744172a511"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10322537
+project-id = 1619127

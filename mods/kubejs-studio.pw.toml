@@ -1,0 +1,13 @@
+name = "KubeJS Studio"
+filename = "kubejsstudio-forge-1.20.1-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2ffe0b80336eefee766944996363cb80be00a774"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9011834
+project-id = 1597398

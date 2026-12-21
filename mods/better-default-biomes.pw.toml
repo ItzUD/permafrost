@@ -1,0 +1,13 @@
+name = "BetterDefaultBiomes"
+filename = "BetterDefaultBiomes-1.20.1-Alpha 5.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "737c83db346244d08d4881db9c43257b2f2f5d20"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5059043
+project-id = 379768

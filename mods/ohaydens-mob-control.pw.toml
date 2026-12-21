@@ -1,0 +1,13 @@
+name = "Mob Control: Add custom AI, break blocks, regrowth, spawners, plus more! Bad mobs? Block them! You're in control of your mobs!"
+filename = "mobcontrol-1.20.1-2.0.1-beta-2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1a8976343bb8fd524e48a6bdf104228b4255e50a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8454160
+project-id = 1261370

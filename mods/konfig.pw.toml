@@ -1,0 +1,13 @@
+name = "Konfig"
+filename = "konfig-forge-0.10.3-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4bb1c48c91c749234e221f4aee5b14db0e953743"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9515397
+project-id = 1479633
