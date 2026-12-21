@@ -1,0 +1,12 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "71F7548F52CD5C67"
+	icon: "create:wrench"
+	id: "026EE9F582B507F5"
+	order_index: 2
+	quest_links: [ ]
+	quests: [ ]
+	title: "Create"
+}

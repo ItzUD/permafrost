@@ -1,0 +1,36 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "thawing_everything"
+	group: ""
+	icon: "spider_overhaul:ice_snowball"
+	id: "7D51F0FA9F470DFD"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["The cold out here doesn't wait. Gather some &6wood&r and use the &6coal&r to craft a &eCampfire.&r it'll keep the &bfrost&r at bay and give you a place to &6warm&r up before night falls."]
+			id: "529142E6C5A4704A"
+			tasks: [{
+				id: "5570ECB17AE29104"
+				item: "minecraft:campfire"
+				type: "item"
+			}]
+			title: "First Spark"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "2F5B4236D314AE5A"
+			tasks: [{
+				count: 16L
+				id: "2BF2590A9C790A84"
+				item: { Count: 16, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	title: "Thawing Everything"
+}

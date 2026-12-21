@@ -1,0 +1,88 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cold_sweat"
+	group: "71F7548F52CD5C67"
+	icon: "cold_sweat:goat_fur"
+	id: "0130170E60B372D3"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1D462177E180FA10"]
+			hide_details_until_startable: false
+			id: "2B0DA89D71571BEC"
+			tasks: [{
+				id: "08BB3A4FC8F7E260"
+				item: "cold_sweat:waterskin"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08BB3A4FC8F7E260"]
+			dependency_requirement: "one_completed"
+			id: "71108D23283C635A"
+			tasks: [{
+				id: "7718DE8006FB6B48"
+				item: "cold_sweat:thermometer"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "71BE06EDB0909EC5"
+			tasks: [{
+				id: "0BB2B6CCFED140B0"
+				item: "cold_sweat:sewing_table"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "66EB58F42011A471"
+			tasks: [{
+				id: "6371C80FB4FBD7F9"
+				item: "cold_sweat:goat_fur"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1D462177E180FA10"]
+			id: "373F683D38E6467D"
+			tasks: [{
+				id: "6BC294B13719BABA"
+				item: "cold_sweat:boiler"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "25B47E8051BC2AA5"
+			tasks: [{
+				id: "5CBDA4EF0D6111BF"
+				item: "cold_sweat:hearth"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "1D462177E180FA10"
+			tasks: [{
+				id: "70C33D61A381C891"
+				title: "Cold Sweat"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	title: "Cold Sweat"
+}

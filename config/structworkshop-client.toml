@@ -1,0 +1,55 @@
+
+[ui]
+	#Interface theme: BOOK, CLASSIC, ADVANCEMENT, WORKSHOP or MOONLIT.
+	#Allowed Values: BOOK, CLASSIC, ADVANCEMENT, WORKSHOP, MOONLIT
+	theme = "MOONLIT"
+	#Library mode on open; the last one used is remembered.
+	#Allowed Values: SIMPLE, PRO
+	defaultMode = "SIMPLE"
+	#auto, follow (the game's GUI scale) or 1..6.
+	scale = "auto"
+	#Accent colour as #RRGGBB (WORKSHOP theme only).
+	accent = "#E08A4C"
+	#Turn off interface animations.
+	reduceMotion = false
+	#Delay before tooltips show, in milliseconds.
+	#Range: 0 ~ 5000
+	tooltipDelayMs = 450
+
+[preview]
+	#HIGH = block models with AO, MEDIUM = no AO, LOW = simplified voxels.
+	#Allowed Values: HIGH, MEDIUM, LOW
+	quality = "HIGH"
+	#Structures with more blocks than this are previewed in simplified form.
+	#Range: 1000 ~ 16777216
+	maxBlocks = 400000
+	#In-memory cache for templates, in MB.
+	#Range: 16 ~ 4096
+	cacheMB = 256
+	#On-disk cache for templates received from servers, in MB.
+	#Range: 0 ~ 16384
+	diskCacheMB = 512
+	#Rotate the preview slowly by itself.
+	autoRotate = true
+	#Render block entities in the preview (experimental).
+	blockEntities = false
+
+[selection]
+	#How far the wand can pick a point with the far-pick key.
+	#Range: 8 ~ 4096
+	farPickRange = 128
+	#Draw a grid on the faces of the selection.
+	grid = true
+	#Show the selection even without the wand in hand.
+	alwaysShow = false
+
+[hud]
+	#Show the selection panel.
+	enabled = true
+	#Where the panel sits on the screen.
+	#Allowed Values: LEFT_MIDDLE, TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	anchor = "LEFT_MIDDLE"
+	#AUTO keeps one line of hints after you have saved three times.
+	#Allowed Values: AUTO, ALWAYS, NEVER
+	hints = "AUTO"
+

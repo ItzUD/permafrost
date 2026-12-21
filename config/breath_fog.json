@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "firstPerson": true,
+  "thirdPerson": true,
+  "nearbyPlayers": true,
+  "pixelated": true,
+  "intensity": 1.0,
+  "firstPersonIntensity": 1.0
+}

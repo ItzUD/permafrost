@@ -1,0 +1,7 @@
+# Structure Workshop startup options. Read once when the game starts; changes need a restart.
+
+# Register the selection wand item (structworkshop:selection_wand).
+# Set to false on a server so that players without Structure Workshop can join: item registries are synced
+# on login and a client missing the item is refused. /sw wand then hands out a marked blaze rod instead,
+# and wand clicks are handled on the server. Existing selection wand items disappear on a side set to false.
+registerWandItem = true
